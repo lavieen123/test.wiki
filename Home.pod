@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kharyl - Fake Wikipedia</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Times New Roman, sans-serif;
+            background-color: #f8f9fa;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        h1 {
+            font-size: 28px;
+            color: #000080;
+        }
+
+        .infobox {
+            float: right;
+            width: 300px;
+            background: #f3f3f3;
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        .infobox img {
+            width: 100%;
+            border-radius: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        td, th {
+            border: 1px solid #ccc;
+            padding: 8px;
+        }
+
+        .footer {
+            font-size: 12px;
+            color: #777;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        /* Lover stats styles */
+        .stat {
+            margin: 10px 0;
+        }
+
+        .stat-label {
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        .stat-output {
+            text-align: right;
+            font-size: 12px;
+            color: #800040;
+        }
+
+        input[type=range] {
+            width: 100%;
+            accent-color: #ff69b4;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Kharyl</h1>
+        <div class="infobox">
+            <img src="https://github.com/lavieen123/fakewiki/blob/main/images/ECE1EDA0-625A-436F-AA21-5F0BD416A5DA.JPG?raw=true" width="300">
+            <table>
+                <tr><th colspan="2">Personal Details</th></tr>
+                <tr><td><b>Born</b></td><td> February 26, 2003 </td></tr>
+                <tr><td><b>Occupation</b></td><td>GF q</td></tr>
+                <tr><td><b>Known for</b></td><td>making me the happiest person ever</td></tr>
+                <tr><th colspan="2">Category</th></tr>
+                <tr><td><b>Tampuhin</b></td><td> 100 </td></tr>
+                <tr><td><b>Iyakin [NEW]</b></td><td>100</td></tr>
+                <tr><td><b>So lambing so sweet</b></td><td>90</td></tr>
+                <tr><td><b>So lambing so sweet</b></td><td>90</td></tr>
+                <tr><td><b>TOTAL</b></td><td> 100% pogi </td></tr>
+            </table>
+        </div>
+
+        <h2>Early Life & Background</h2>
+        <p>Boring ang buhay niya kasi wala pa aq kaya wala ako malalagay hehehe.</p>
+        <p>char HAHAHAHAH</p>
+
+        <h2>Awards & Achievements</h2>
+        <ul>
+            <li>🏆 Best GF Ever</li>
+            <li>🍕 Subok ang patience Champion</li>
+            <li>💖 Best Singer: MRLD Who?</li>
+            <li>💖 Taga Buhat sa CODM -- MVP</li>
+        </ul>
+
+        <h2>🔮 Love Horoscope & Astrological Analysis</h2>
+        <p>📌 Star Signs: Aquarius and Virgo</p>
+        <p>📌 Zodiac Match with Vaugn: 🌟 <i>A Cosmic-Level Connection! 🌟</i></p>
+        <p>📌 Fortune Tellers Predict:</p>
+        <ul>
+            <li><b>Future together</b> Meant to be!</li>
+            <li><i>SUMAKSES KA!!</i></li>
+        </ul>
+
+<h2>🎨 Kharyl’s Favorite Things 💖</h2>
+<ul>
+    <li>🍔 **Favorite Food**: Anything that has cheese (aka life goals!)</li>
+    <li>🍔 **Favorite Drink**: Iced Spanish Latte, Matcha, Oatside Chocolate Drink & Pocari ???</li>
+    <li>🎮 **Favorite Animal**: CODM (she’s secretly a pro, don’t let her fool you!)</li>
+    <li>📚 **Favorite Activity**: Playing Online Games (adik level) </li>
+    <li>🎶 **Favorite Song**: “reasons” by Matt Vann (recommended)</li>
+    <li>🧸 **Favorite Series**: Stranger Things🤫</li>
+</ul>
+
+
+
+        <h2>Verified Love Science™ Study 🔬</h2>
+        <p>📌 Recent peer-reviewed studies confirm that:</p>  
+        <ul>
+            <li>The sound of your voice has been found to cure bad days instantly.</li>
+            <li>Playing together lessens her gf's stress <i> kahit na natatalo hehehe</i></li> 
+            <li>Misunderstandings lead to tampo and crying so <b>no no away na</b></li>
+        </ul>
+
+        <p><b>Conclusion:</b> Scientists agree: Kharyl is the best thing to ever happen to Vaugn! 💖</p>
+
+        <h2>References</h2>
+        <ol>
+            <li>💖 <a href="https://lovejournal.example.com/[partner-name]" target="_blank">"The Ultimate Guide to Being Adorable"</a>. Love Journal, 2025.</li>
+            <li>🥰 <a href="https://romancehistory.example.com/[your-name]-[partner-name]" target="_blank">"A Love Story for the Ages: [Your Name] & [Partner's Name]"</a>. Romance History Archives.</li>
+            <li>🍕 <a href="https://snackstudies.example.com/snack-sharing-expert" target="_blank">"The Science of Snack Sharing"</a>. Snack Studies Institute.</li>
+            <li>🌟 <a href="https://hugsaremagic.example.com" target="_blank">"The Magic of Hugs: A Study on the Best Hugger Ever"</a>. Cuddle Research Center.</li>
+        </ol>
+
+        <h2>Message</h2>
+        <p>Happy nth month my love! *insert love language and appreciation* </p>
+
+        <div class="footer">
+            <p><i>Last edited by: Vaugn Barde | This page is 100% factually accurate and cannot be disputed.</i></p>
+        </div>
+    </div>
+
+
+</body>
+</html>
