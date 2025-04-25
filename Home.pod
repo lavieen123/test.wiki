@@ -93,8 +93,9 @@
                 <tr><td><b>Tampuhin</b></td><td> 100 </td></tr>
                 <tr><td><b>Iyakin [NEW]</b></td><td>100</td></tr>
                 <tr><td><b>So lambing so sweet</b></td><td>90</td></tr>
-                <tr><td><b>So lambing so sweet</b></td><td>90</td></tr>
-                <tr><td><b>TOTAL</b></td><td> 100% pogi </td></tr>
+                <tr><td><b>Pangugulila </b></td><td>90</td></tr>
+                <tr><td><b>Super patient</b></td><td>90</td></tr>
+                <tr><td><b>TOTAL</b></td><td> 100% pogi™ </td></tr>
             </table>
         </div>
 
@@ -121,15 +122,15 @@
 
 <h2>🎨 Kharyl’s Favorite Things 💖</h2>
 <ul>
-    <li>🍔 **Favorite Food**: Anything that has cheese (aka life goals!)</li>
-    <li>🍔 **Favorite Drink**: Iced Spanish Latte, Matcha, Oatside Chocolate Drink & Pocari ???</li>
-    <li>🎮 **Favorite Animal**: CODM (she’s secretly a pro, don’t let her fool you!)</li>
-    <li>📚 **Favorite Activity**: Playing Online Games (adik level) </li>
-    <li>🎶 **Favorite Song**: “reasons” by Matt Vann (recommended)</li>
-    <li>🧸 **Favorite Series**: Stranger Things🤫</li>
+    <li>🍔 Favorite Food: Anything that has cheese (aka life goals!)</li>
+    <li>🍔 Favorite Drink: Iced Spanish Latte, Matcha, Oatside Chocolate Drink & Pocari ???</li>
+    <li>🎮 Favorite Animal: CODM (she’s secretly a pro, don’t let her fool you!)</li>
+    <li>📚 Favorite Activity: Playing Online Games (adik level) </li>
+    <li>🎶 Favorite Song: “reasons” by Matt Vann (recommended)</li>
+    <li>🧸 Favorite Series: Stranger Things🤫</li>
 </ul>
 
-
+<h3>Lover Stats 🔥</h3>
 
         <h2>Verified Love Science™ Study 🔬</h2>
         <p>📌 Recent peer-reviewed studies confirm that:</p>  
