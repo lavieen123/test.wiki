@@ -89,7 +89,7 @@
                 <tr><td><b>Born</b></td><td> February 26, 2003 </td></tr>
                 <tr><td><b>Occupation</b></td><td>GF q</td></tr>
                 <tr><td><b>Known for</b></td><td>making me the happiest person ever</td></tr>
-                <tr><th colspan="2">Category</th></tr>
+                <tr><th colspan="2">Current Stats</th></tr>
                 <tr><td><b>Tampuhin</b></td><td> 100 </td></tr>
                 <tr><td><b>Iyakin [NEW]</b></td><td>100</td></tr>
                 <tr><td><b>So lambing so sweet</b></td><td>90</td></tr>
